@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Functional Tools by Tytialo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-glow"></div>
+
+<header class="navbar">
+  <a class="brand" href="#">
+    <div class="brand-icon">FT</div>
+    <div><b>Functional Tools</b><small>by Tytialo</small></div>
+  </a>
+  <nav>
+    <a href="#tools">Tools</a>
+    <a href="#about">About</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn">☰</button>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <span class="eyebrow">25+ FREE DIGITAL TOOLS</span>
+    <h1>Powerful tools.<br><span>Simple to use.</span></h1>
+    <p>Useful tools for everyday life, creativity, productivity and more. Everything in one place.</p>
+    <a href="#tools" class="primary-btn">Explore Tools <span>→</span></a>
+  </div>
+  <div class="hero-art">
+    <div class="orb orb-a"></div><div class="orb orb-b"></div>
+    <div class="floating f1">⌘</div><div class="floating f2">⚙</div><div class="floating f3">✦</div>
+    <div class="ft-logo">FT</div>
+  </div>
+</section>
+
+<section class="tools-section" id="tools">
+  <div class="section-head">
+    <div><span class="eyebrow">TOOLS LIBRARY</span><h2>Choose your tool</h2></div>
+    <div class="search"><span>⌕</span><input id="searchInput" placeholder="Search tools..."></div>
+  </div>
+  <div class="categories" id="categories">
+    <button class="active" data-category="all">All Tools</button>
+    <button data-category="downloader">Downloader</button>
+    <button data-category="creative">Creative</button>
+    <button data-category="utility">Utility</button>
+    <button data-category="image">Image</button>
+    <button data-category="productivity">Productivity</button>
+  </div>
+  <div class="tools-grid" id="toolsGrid"></div>
+  <div class="empty" id="empty">No tools found.</div>
+</section>
+
+<section class="about" id="about">
+  <span class="eyebrow">ABOUT</span>
+  <h2>Built to be useful.</h2>
+  <p>Functional Tools by Tytialo is a collection of simple, useful and functional digital tools.</p>
+</section>
+</main>
+
+<footer><b>Functional Tools <span>by Tytialo</span></b><small>© 2026 Functional Tools</small></footer>
+
+<div class="modal" id="modal">
+  <div class="modal-box">
+    <button class="close" id="closeModal">×</button>
+    <div id="toolContent"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
